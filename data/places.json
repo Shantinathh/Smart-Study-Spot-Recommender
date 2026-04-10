@@ -1,0 +1,3362 @@
+[
+    {
+        "name": "Bangalore_Place_0",
+        "rating": 4.3,
+        "wifi": 0.32,
+        "noise": 0.16,
+        "crowd": 0.74,
+        "location": {
+            "type": "Point",
+            "coordinates": [
+                77.57126200436981,
+                12.952551222192115
+            ]
+        }
+    },
+    {
+        "name": "Bangalore_Place_1",
+        "rating": 4.9,
+        "wifi": 0.82,
+        "noise": 0.38,
+        "crowd": 0.86,
+        "location": {
+            "type": "Point",
+            "coordinates": [
+                77.62442542536452,
+                12.992559981394788
+            ]
+        }
+    },
+    {
+        "name": "Bangalore_Place_2",
+        "rating": 4.1,
+        "wifi": 0.66,
+        "noise": 0.31,
+        "crowd": 0.63,
+        "location": {
+            "type": "Point",
+            "coordinates": [
+                77.5863602636818,
+                12.97462152300722
+            ]
+        }
+    },
+    {
+        "name": "Bangalore_Place_3",
+        "rating": 5.0,
+        "wifi": 0.23,
+        "noise": 0.08,
+        "crowd": 0.78,
+        "location": {
+            "type": "Point",
+            "coordinates": [
+                77.55773654141251,
+                12.96329429225061
+            ]
+        }
+    },
+    {
+        "name": "Bangalore_Place_4",
+        "rating": 3.5,
+        "wifi": 0.19,
+        "noise": 0.55,
+        "crowd": 0.65,
+        "location": {
+            "type": "Point",
+            "coordinates": [
+                77.58878967263539,
+                13.003284587697953
+            ]
+        }
+    },
+    {
+        "name": "Bangalore_Place_5",
+        "rating": 4.9,
+        "wifi": 0.3,
+        "noise": 0.63,
+        "crowd": 0.72,
+        "location": {
+            "type": "Point",
+            "coordinates": [
+                77.56591611597554,
+                12.968170211513803
+            ]
+        }
+    },
+    {
+        "name": "Bangalore_Place_6",
+        "rating": 3.6,
+        "wifi": 0.15,
+        "noise": 0.89,
+        "crowd": 0.34,
+        "location": {
+            "type": "Point",
+            "coordinates": [
+                77.62151068829712,
+                12.947290440651862
+            ]
+        }
+    },
+    {
+        "name": "Bangalore_Place_7",
+        "rating": 3.8,
+        "wifi": 0.14,
+        "noise": 0.49,
+        "crowd": 0.94,
+        "location": {
+            "type": "Point",
+            "coordinates": [
+                77.59340327734306,
+                12.97777545365116
+            ]
+        }
+    },
+    {
+        "name": "Bangalore_Place_8",
+        "rating": 4.2,
+        "wifi": 0.33,
+        "noise": 0.29,
+        "crowd": 0.89,
+        "location": {
+            "type": "Point",
+            "coordinates": [
+                77.54907231457406,
+                12.996310508020724
+            ]
+        }
+    },
+    {
+        "name": "Bangalore_Place_9",
+        "rating": 4.9,
+        "wifi": 0.68,
+        "noise": 0.48,
+        "crowd": 0.06,
+        "location": {
+            "type": "Point",
+            "coordinates": [
+                77.62984176611693,
+                13.004819085923444
+            ]
+        }
+    },
+    {
+        "name": "Bangalore_Place_10",
+        "rating": 3.0,
+        "wifi": 0.91,
+        "noise": 0.74,
+        "crowd": 0.6,
+        "location": {
+            "type": "Point",
+            "coordinates": [
+                77.61039899065551,
+                12.982600718836396
+            ]
+        }
+    },
+    {
+        "name": "Bangalore_Place_11",
+        "rating": 4.1,
+        "wifi": 0.07,
+        "noise": 0.63,
+        "crowd": 0.19,
+        "location": {
+            "type": "Point",
+            "coordinates": [
+                77.64417671500007,
+                12.988440026676203
+            ]
+        }
+    },
+    {
+        "name": "Bangalore_Place_12",
+        "rating": 4.8,
+        "wifi": 0.43,
+        "noise": 0.08,
+        "crowd": 0.14,
+        "location": {
+            "type": "Point",
+            "coordinates": [
+                77.54758915657975,
+                13.001723089750065
+            ]
+        }
+    },
+    {
+        "name": "Bangalore_Place_13",
+        "rating": 4.8,
+        "wifi": 0.33,
+        "noise": 0.08,
+        "crowd": 0.99,
+        "location": {
+            "type": "Point",
+            "coordinates": [
+                77.5895526989038,
+                12.939669559357407
+            ]
+        }
+    },
+    {
+        "name": "Bangalore_Place_14",
+        "rating": 4.5,
+        "wifi": 0.06,
+        "noise": 0.57,
+        "crowd": 0.04,
+        "location": {
+            "type": "Point",
+            "coordinates": [
+                77.58881789966136,
+                12.926311418092702
+            ]
+        }
+    },
+    {
+        "name": "Bangalore_Place_15",
+        "rating": 4.5,
+        "wifi": 0.17,
+        "noise": 0.01,
+        "crowd": 0.98,
+        "location": {
+            "type": "Point",
+            "coordinates": [
+                77.58635822967985,
+                12.96403555422336
+            ]
+        }
+    },
+    {
+        "name": "Bangalore_Place_16",
+        "rating": 4.6,
+        "wifi": 0.62,
+        "noise": 0.94,
+        "crowd": 0.43,
+        "location": {
+            "type": "Point",
+            "coordinates": [
+                77.55066218958885,
+                12.922493516030578
+            ]
+        }
+    },
+    {
+        "name": "Bangalore_Place_17",
+        "rating": 3.9,
+        "wifi": 0.45,
+        "noise": 0.61,
+        "crowd": 0.29,
+        "location": {
+            "type": "Point",
+            "coordinates": [
+                77.62739804782538,
+                12.959789322571236
+            ]
+        }
+    },
+    {
+        "name": "Bangalore_Place_18",
+        "rating": 4.2,
+        "wifi": 0.79,
+        "noise": 0.26,
+        "crowd": 0.06,
+        "location": {
+            "type": "Point",
+            "coordinates": [
+                77.58925082046386,
+                12.992752669835191
+            ]
+        }
+    },
+    {
+        "name": "Bangalore_Place_19",
+        "rating": 3.8,
+        "wifi": 0.91,
+        "noise": 0.12,
+        "crowd": 0.87,
+        "location": {
+            "type": "Point",
+            "coordinates": [
+                77.63259356489382,
+                12.929196930848132
+            ]
+        }
+    },
+    {
+        "name": "Bangalore_Place_20",
+        "rating": 3.7,
+        "wifi": 0.34,
+        "noise": 0.12,
+        "crowd": 0.18,
+        "location": {
+            "type": "Point",
+            "coordinates": [
+                77.63017113807592,
+                12.968224618006074
+            ]
+        }
+    },
+    {
+        "name": "Bangalore_Place_21",
+        "rating": 3.4,
+        "wifi": 0.93,
+        "noise": 0.68,
+        "crowd": 0.99,
+        "location": {
+            "type": "Point",
+            "coordinates": [
+                77.58313290376437,
+                12.997227803736187
+            ]
+        }
+    },
+    {
+        "name": "Bangalore_Place_22",
+        "rating": 3.7,
+        "wifi": 0.27,
+        "noise": 0.86,
+        "crowd": 0.45,
+        "location": {
+            "type": "Point",
+            "coordinates": [
+                77.5984028204352,
+                13.006468562592024
+            ]
+        }
+    },
+    {
+        "name": "Bangalore_Place_23",
+        "rating": 3.5,
+        "wifi": 0.28,
+        "noise": 0.46,
+        "crowd": 0.34,
+        "location": {
+            "type": "Point",
+            "coordinates": [
+                77.59722512913301,
+                12.986647007390058
+            ]
+        }
+    },
+    {
+        "name": "Bangalore_Place_24",
+        "rating": 3.6,
+        "wifi": 0.96,
+        "noise": 0.91,
+        "crowd": 0.35,
+        "location": {
+            "type": "Point",
+            "coordinates": [
+                77.62300366518573,
+                12.931632451067099
+            ]
+        }
+    },
+    {
+        "name": "Bangalore_Place_25",
+        "rating": 4.0,
+        "wifi": 0.73,
+        "noise": 0.83,
+        "crowd": 0.23,
+        "location": {
+            "type": "Point",
+            "coordinates": [
+                77.63704353649614,
+                13.009226931796045
+            ]
+        }
+    },
+    {
+        "name": "Bangalore_Place_26",
+        "rating": 4.2,
+        "wifi": 0.12,
+        "noise": 0.76,
+        "crowd": 0.75,
+        "location": {
+            "type": "Point",
+            "coordinates": [
+                77.5470284349524,
+                12.973640062760849
+            ]
+        }
+    },
+    {
+        "name": "Bangalore_Place_27",
+        "rating": 3.9,
+        "wifi": 0.01,
+        "noise": 0.75,
+        "crowd": 0.01,
+        "location": {
+            "type": "Point",
+            "coordinates": [
+                77.60916003712917,
+                12.980389452048414
+            ]
+        }
+    },
+    {
+        "name": "Bangalore_Place_28",
+        "rating": 3.8,
+        "wifi": 0.31,
+        "noise": 0.49,
+        "crowd": 0.32,
+        "location": {
+            "type": "Point",
+            "coordinates": [
+                77.62403075776507,
+                12.979880657655478
+            ]
+        }
+    },
+    {
+        "name": "Bangalore_Place_29",
+        "rating": 4.5,
+        "wifi": 0.65,
+        "noise": 0.08,
+        "crowd": 0.66,
+        "location": {
+            "type": "Point",
+            "coordinates": [
+                77.61706626727089,
+                12.9507983774978
+            ]
+        }
+    },
+    {
+        "name": "Delhi_Place_0",
+        "rating": 4.2,
+        "wifi": 0.56,
+        "noise": 0.28,
+        "crowd": 0.61,
+        "location": {
+            "type": "Point",
+            "coordinates": [
+                77.14949864850324,
+                28.660090455462598
+            ]
+        }
+    },
+    {
+        "name": "Delhi_Place_1",
+        "rating": 3.8,
+        "wifi": 0.85,
+        "noise": 0.69,
+        "crowd": 0.12,
+        "location": {
+            "type": "Point",
+            "coordinates": [
+                77.06234879764168,
+                28.667128267542576
+            ]
+        }
+    },
+    {
+        "name": "Delhi_Place_2",
+        "rating": 3.3,
+        "wifi": 0.74,
+        "noise": 0.51,
+        "crowd": 0.52,
+        "location": {
+            "type": "Point",
+            "coordinates": [
+                77.1157805237151,
+                28.751683319598595
+            ]
+        }
+    },
+    {
+        "name": "Delhi_Place_3",
+        "rating": 4.8,
+        "wifi": 0.21,
+        "noise": 0.05,
+        "crowd": 0.08,
+        "location": {
+            "type": "Point",
+            "coordinates": [
+                77.10944612842856,
+                28.672734711378233
+            ]
+        }
+    },
+    {
+        "name": "Delhi_Place_4",
+        "rating": 4.3,
+        "wifi": 0.44,
+        "noise": 0.62,
+        "crowd": 0.47,
+        "location": {
+            "type": "Point",
+            "coordinates": [
+                77.09056473197028,
+                28.728861489728907
+            ]
+        }
+    },
+    {
+        "name": "Delhi_Place_5",
+        "rating": 4.5,
+        "wifi": 0.12,
+        "noise": 0.39,
+        "crowd": 0.49,
+        "location": {
+            "type": "Point",
+            "coordinates": [
+                77.11216868732045,
+                28.693587467260944
+            ]
+        }
+    },
+    {
+        "name": "Delhi_Place_6",
+        "rating": 4.9,
+        "wifi": 0.28,
+        "noise": 0.97,
+        "crowd": 0.38,
+        "location": {
+            "type": "Point",
+            "coordinates": [
+                77.08440198084452,
+                28.718977632960772
+            ]
+        }
+    },
+    {
+        "name": "Delhi_Place_7",
+        "rating": 4.7,
+        "wifi": 0.59,
+        "noise": 0.36,
+        "crowd": 0.5,
+        "location": {
+            "type": "Point",
+            "coordinates": [
+                77.0569028062715,
+                28.664011272435655
+            ]
+        }
+    },
+    {
+        "name": "Delhi_Place_8",
+        "rating": 4.5,
+        "wifi": 0.93,
+        "noise": 0.41,
+        "crowd": 0.95,
+        "location": {
+            "type": "Point",
+            "coordinates": [
+                77.07101886680157,
+                28.699645160287666
+            ]
+        }
+    },
+    {
+        "name": "Delhi_Place_9",
+        "rating": 4.1,
+        "wifi": 0.95,
+        "noise": 0.54,
+        "crowd": 0.13,
+        "location": {
+            "type": "Point",
+            "coordinates": [
+                77.0894228898523,
+                28.679114354396866
+            ]
+        }
+    },
+    {
+        "name": "Delhi_Place_10",
+        "rating": 4.3,
+        "wifi": 0.48,
+        "noise": 0.91,
+        "crowd": 0.98,
+        "location": {
+            "type": "Point",
+            "coordinates": [
+                77.15040799439842,
+                28.75362269620674
+            ]
+        }
+    },
+    {
+        "name": "Delhi_Place_11",
+        "rating": 4.3,
+        "wifi": 0.61,
+        "noise": 0.19,
+        "crowd": 0.6,
+        "location": {
+            "type": "Point",
+            "coordinates": [
+                77.07344691153267,
+                28.693615370513502
+            ]
+        }
+    },
+    {
+        "name": "Delhi_Place_12",
+        "rating": 4.2,
+        "wifi": 0.25,
+        "noise": 0.92,
+        "crowd": 0.69,
+        "location": {
+            "type": "Point",
+            "coordinates": [
+                77.13544013722053,
+                28.68610120157965
+            ]
+        }
+    },
+    {
+        "name": "Delhi_Place_13",
+        "rating": 4.3,
+        "wifi": 0.82,
+        "noise": 0.43,
+        "crowd": 0.19,
+        "location": {
+            "type": "Point",
+            "coordinates": [
+                77.148043943813,
+                28.67085381208876
+            ]
+        }
+    },
+    {
+        "name": "Delhi_Place_14",
+        "rating": 3.7,
+        "wifi": 0.2,
+        "noise": 0.71,
+        "crowd": 0.92,
+        "location": {
+            "type": "Point",
+            "coordinates": [
+                77.14491517251635,
+                28.711080727458825
+            ]
+        }
+    },
+    {
+        "name": "Delhi_Place_15",
+        "rating": 4.5,
+        "wifi": 0.38,
+        "noise": 0.88,
+        "crowd": 0.2,
+        "location": {
+            "type": "Point",
+            "coordinates": [
+                77.11105949202471,
+                28.710265044423135
+            ]
+        }
+    },
+    {
+        "name": "Delhi_Place_16",
+        "rating": 4.5,
+        "wifi": 0.72,
+        "noise": 0.7,
+        "crowd": 0.91,
+        "location": {
+            "type": "Point",
+            "coordinates": [
+                77.0709963927822,
+                28.658227420201655
+            ]
+        }
+    },
+    {
+        "name": "Delhi_Place_17",
+        "rating": 4.3,
+        "wifi": 0.69,
+        "noise": 0.98,
+        "crowd": 0.25,
+        "location": {
+            "type": "Point",
+            "coordinates": [
+                77.11406545024225,
+                28.720220344360232
+            ]
+        }
+    },
+    {
+        "name": "Delhi_Place_18",
+        "rating": 4.4,
+        "wifi": 0.07,
+        "noise": 0.26,
+        "crowd": 0.1,
+        "location": {
+            "type": "Point",
+            "coordinates": [
+                77.14075556314707,
+                28.69896270731802
+            ]
+        }
+    },
+    {
+        "name": "Delhi_Place_19",
+        "rating": 4.7,
+        "wifi": 0.78,
+        "noise": 0.88,
+        "crowd": 0.29,
+        "location": {
+            "type": "Point",
+            "coordinates": [
+                77.10002379402299,
+                28.72040536347627
+            ]
+        }
+    },
+    {
+        "name": "Delhi_Place_20",
+        "rating": 3.9,
+        "wifi": 0.58,
+        "noise": 0.08,
+        "crowd": 0.45,
+        "location": {
+            "type": "Point",
+            "coordinates": [
+                77.09787364365971,
+                28.727945428259975
+            ]
+        }
+    },
+    {
+        "name": "Delhi_Place_21",
+        "rating": 3.4,
+        "wifi": 0.44,
+        "noise": 0.3,
+        "crowd": 0.76,
+        "location": {
+            "type": "Point",
+            "coordinates": [
+                77.0969632029559,
+                28.68906834733629
+            ]
+        }
+    },
+    {
+        "name": "Delhi_Place_22",
+        "rating": 3.3,
+        "wifi": 0.75,
+        "noise": 0.1,
+        "crowd": 0.75,
+        "location": {
+            "type": "Point",
+            "coordinates": [
+                77.1436956972811,
+                28.735884273085148
+            ]
+        }
+    },
+    {
+        "name": "Delhi_Place_23",
+        "rating": 4.2,
+        "wifi": 0.16,
+        "noise": 0.21,
+        "crowd": 0.18,
+        "location": {
+            "type": "Point",
+            "coordinates": [
+                77.1106437975152,
+                28.698915309819643
+            ]
+        }
+    },
+    {
+        "name": "Delhi_Place_24",
+        "rating": 3.9,
+        "wifi": 0.07,
+        "noise": 0.68,
+        "crowd": 0.54,
+        "location": {
+            "type": "Point",
+            "coordinates": [
+                77.11756462099713,
+                28.660509869632456
+            ]
+        }
+    },
+    {
+        "name": "Delhi_Place_25",
+        "rating": 3.1,
+        "wifi": 0.47,
+        "noise": 0.9,
+        "crowd": 0.62,
+        "location": {
+            "type": "Point",
+            "coordinates": [
+                77.11187751251363,
+                28.68937177740063
+            ]
+        }
+    },
+    {
+        "name": "Delhi_Place_26",
+        "rating": 4.6,
+        "wifi": 0.85,
+        "noise": 0.73,
+        "crowd": 0.38,
+        "location": {
+            "type": "Point",
+            "coordinates": [
+                77.10564268974005,
+                28.74639792444284
+            ]
+        }
+    },
+    {
+        "name": "Delhi_Place_27",
+        "rating": 4.1,
+        "wifi": 0.05,
+        "noise": 0.08,
+        "crowd": 0.19,
+        "location": {
+            "type": "Point",
+            "coordinates": [
+                77.05932078344665,
+                28.727799483958716
+            ]
+        }
+    },
+    {
+        "name": "Delhi_Place_28",
+        "rating": 3.7,
+        "wifi": 0.63,
+        "noise": 0.19,
+        "crowd": 1.0,
+        "location": {
+            "type": "Point",
+            "coordinates": [
+                77.05535193007204,
+                28.726927744833663
+            ]
+        }
+    },
+    {
+        "name": "Delhi_Place_29",
+        "rating": 4.3,
+        "wifi": 0.88,
+        "noise": 0.79,
+        "crowd": 0.15,
+        "location": {
+            "type": "Point",
+            "coordinates": [
+                77.11501690736749,
+                28.708494119730464
+            ]
+        }
+    },
+    {
+        "name": "Mumbai_Place_0",
+        "rating": 3.4,
+        "wifi": 0.99,
+        "noise": 0.31,
+        "crowd": 0.26,
+        "location": {
+            "type": "Point",
+            "coordinates": [
+                72.86614019482349,
+                19.090180627009342
+            ]
+        }
+    },
+    {
+        "name": "Mumbai_Place_1",
+        "rating": 3.3,
+        "wifi": 0.5,
+        "noise": 0.26,
+        "crowd": 0.65,
+        "location": {
+            "type": "Point",
+            "coordinates": [
+                72.86242264263393,
+                19.038783698001986
+            ]
+        }
+    },
+    {
+        "name": "Mumbai_Place_2",
+        "rating": 4.4,
+        "wifi": 0.22,
+        "noise": 0.08,
+        "crowd": 0.6,
+        "location": {
+            "type": "Point",
+            "coordinates": [
+                72.92727097303016,
+                19.041767870942383
+            ]
+        }
+    },
+    {
+        "name": "Mumbai_Place_3",
+        "rating": 3.3,
+        "wifi": 0.75,
+        "noise": 0.34,
+        "crowd": 0.74,
+        "location": {
+            "type": "Point",
+            "coordinates": [
+                72.87206883112198,
+                19.05219532575371
+            ]
+        }
+    },
+    {
+        "name": "Mumbai_Place_4",
+        "rating": 3.6,
+        "wifi": 0.12,
+        "noise": 0.33,
+        "crowd": 0.19,
+        "location": {
+            "type": "Point",
+            "coordinates": [
+                72.91298827706224,
+                19.033748553260114
+            ]
+        }
+    },
+    {
+        "name": "Mumbai_Place_5",
+        "rating": 4.7,
+        "wifi": 0.05,
+        "noise": 0.5,
+        "crowd": 0.24,
+        "location": {
+            "type": "Point",
+            "coordinates": [
+                72.86519155157156,
+                19.072457935358596
+            ]
+        }
+    },
+    {
+        "name": "Mumbai_Place_6",
+        "rating": 4.6,
+        "wifi": 0.82,
+        "noise": 0.43,
+        "crowd": 0.65,
+        "location": {
+            "type": "Point",
+            "coordinates": [
+                72.83676704072262,
+                19.08904645217558
+            ]
+        }
+    },
+    {
+        "name": "Mumbai_Place_7",
+        "rating": 3.6,
+        "wifi": 0.63,
+        "noise": 0.46,
+        "crowd": 0.67,
+        "location": {
+            "type": "Point",
+            "coordinates": [
+                72.84702253245575,
+                19.06934364073308
+            ]
+        }
+    },
+    {
+        "name": "Mumbai_Place_8",
+        "rating": 3.4,
+        "wifi": 0.46,
+        "noise": 0.32,
+        "crowd": 0.14,
+        "location": {
+            "type": "Point",
+            "coordinates": [
+                72.88972766367824,
+                19.098560016224575
+            ]
+        }
+    },
+    {
+        "name": "Mumbai_Place_9",
+        "rating": 3.4,
+        "wifi": 0.94,
+        "noise": 0.15,
+        "crowd": 0.47,
+        "location": {
+            "type": "Point",
+            "coordinates": [
+                72.86126956624956,
+                19.057977101440155
+            ]
+        }
+    },
+    {
+        "name": "Mumbai_Place_10",
+        "rating": 4.3,
+        "wifi": 0.1,
+        "noise": 0.07,
+        "crowd": 0.63,
+        "location": {
+            "type": "Point",
+            "coordinates": [
+                72.84633111614164,
+                19.075096317361496
+            ]
+        }
+    },
+    {
+        "name": "Mumbai_Place_11",
+        "rating": 3.6,
+        "wifi": 0.13,
+        "noise": 0.72,
+        "crowd": 0.25,
+        "location": {
+            "type": "Point",
+            "coordinates": [
+                72.88738254484838,
+                19.094704014186455
+            ]
+        }
+    },
+    {
+        "name": "Mumbai_Place_12",
+        "rating": 3.9,
+        "wifi": 0.88,
+        "noise": 0.06,
+        "crowd": 0.1,
+        "location": {
+            "type": "Point",
+            "coordinates": [
+                72.88193382839438,
+                19.099073078062403
+            ]
+        }
+    },
+    {
+        "name": "Mumbai_Place_13",
+        "rating": 3.5,
+        "wifi": 0.63,
+        "noise": 0.79,
+        "crowd": 0.29,
+        "location": {
+            "type": "Point",
+            "coordinates": [
+                72.83011647440661,
+                19.099286198577584
+            ]
+        }
+    },
+    {
+        "name": "Mumbai_Place_14",
+        "rating": 4.8,
+        "wifi": 0.4,
+        "noise": 0.15,
+        "crowd": 0.22,
+        "location": {
+            "type": "Point",
+            "coordinates": [
+                72.86203525715256,
+                19.095522733039992
+            ]
+        }
+    },
+    {
+        "name": "Mumbai_Place_15",
+        "rating": 3.4,
+        "wifi": 0.36,
+        "noise": 0.95,
+        "crowd": 0.16,
+        "location": {
+            "type": "Point",
+            "coordinates": [
+                72.84471681448022,
+                19.026259194048734
+            ]
+        }
+    },
+    {
+        "name": "Mumbai_Place_16",
+        "rating": 4.7,
+        "wifi": 0.69,
+        "noise": 0.06,
+        "crowd": 0.32,
+        "location": {
+            "type": "Point",
+            "coordinates": [
+                72.88497606891366,
+                19.053521850187018
+            ]
+        }
+    },
+    {
+        "name": "Mumbai_Place_17",
+        "rating": 4.6,
+        "wifi": 0.69,
+        "noise": 0.03,
+        "crowd": 0.55,
+        "location": {
+            "type": "Point",
+            "coordinates": [
+                72.91324194974476,
+                19.06948047893667
+            ]
+        }
+    },
+    {
+        "name": "Mumbai_Place_18",
+        "rating": 3.9,
+        "wifi": 0.18,
+        "noise": 0.48,
+        "crowd": 0.34,
+        "location": {
+            "type": "Point",
+            "coordinates": [
+                72.89057247675899,
+                19.07716605669129
+            ]
+        }
+    },
+    {
+        "name": "Mumbai_Place_19",
+        "rating": 4.7,
+        "wifi": 0.48,
+        "noise": 0.28,
+        "crowd": 0.21,
+        "location": {
+            "type": "Point",
+            "coordinates": [
+                72.8801312936349,
+                19.11537537548814
+            ]
+        }
+    },
+    {
+        "name": "Mumbai_Place_20",
+        "rating": 3.2,
+        "wifi": 0.82,
+        "noise": 0.77,
+        "crowd": 0.37,
+        "location": {
+            "type": "Point",
+            "coordinates": [
+                72.8643610314583,
+                19.050147096680536
+            ]
+        }
+    },
+    {
+        "name": "Mumbai_Place_21",
+        "rating": 4.7,
+        "wifi": 0.69,
+        "noise": 0.1,
+        "crowd": 0.3,
+        "location": {
+            "type": "Point",
+            "coordinates": [
+                72.87094486390879,
+                19.09042900393301
+            ]
+        }
+    },
+    {
+        "name": "Mumbai_Place_22",
+        "rating": 4.5,
+        "wifi": 0.38,
+        "noise": 0.39,
+        "crowd": 0.78,
+        "location": {
+            "type": "Point",
+            "coordinates": [
+                72.86165369395914,
+                19.10018430387923
+            ]
+        }
+    },
+    {
+        "name": "Mumbai_Place_23",
+        "rating": 3.3,
+        "wifi": 0.08,
+        "noise": 0.5,
+        "crowd": 0.62,
+        "location": {
+            "type": "Point",
+            "coordinates": [
+                72.89212704293709,
+                19.04841916815085
+            ]
+        }
+    },
+    {
+        "name": "Mumbai_Place_24",
+        "rating": 4.9,
+        "wifi": 0.92,
+        "noise": 0.88,
+        "crowd": 0.61,
+        "location": {
+            "type": "Point",
+            "coordinates": [
+                72.89590506991124,
+                19.0925262485852
+            ]
+        }
+    },
+    {
+        "name": "Mumbai_Place_25",
+        "rating": 4.4,
+        "wifi": 0.76,
+        "noise": 0.15,
+        "crowd": 0.81,
+        "location": {
+            "type": "Point",
+            "coordinates": [
+                72.90030071183457,
+                19.05293558548248
+            ]
+        }
+    },
+    {
+        "name": "Mumbai_Place_26",
+        "rating": 4.8,
+        "wifi": 0.15,
+        "noise": 0.36,
+        "crowd": 0.97,
+        "location": {
+            "type": "Point",
+            "coordinates": [
+                72.86837173784279,
+                19.12026178659004
+            ]
+        }
+    },
+    {
+        "name": "Mumbai_Place_27",
+        "rating": 4.7,
+        "wifi": 0.52,
+        "noise": 0.99,
+        "crowd": 0.42,
+        "location": {
+            "type": "Point",
+            "coordinates": [
+                72.8752676680633,
+                19.04084870483055
+            ]
+        }
+    },
+    {
+        "name": "Mumbai_Place_28",
+        "rating": 4.9,
+        "wifi": 0.57,
+        "noise": 0.85,
+        "crowd": 0.96,
+        "location": {
+            "type": "Point",
+            "coordinates": [
+                72.85771156911926,
+                19.06459096160357
+            ]
+        }
+    },
+    {
+        "name": "Mumbai_Place_29",
+        "rating": 4.7,
+        "wifi": 0.19,
+        "noise": 0.03,
+        "crowd": 0.15,
+        "location": {
+            "type": "Point",
+            "coordinates": [
+                72.91453238752837,
+                19.08594679222901
+            ]
+        }
+    },
+    {
+        "name": "Chennai_Place_0",
+        "rating": 3.5,
+        "wifi": 0.09,
+        "noise": 0.36,
+        "crowd": 0.24,
+        "location": {
+            "type": "Point",
+            "coordinates": [
+                80.31925459194291,
+                13.063238492782201
+            ]
+        }
+    },
+    {
+        "name": "Chennai_Place_1",
+        "rating": 4.5,
+        "wifi": 0.59,
+        "noise": 0.04,
+        "crowd": 0.35,
+        "location": {
+            "type": "Point",
+            "coordinates": [
+                80.28866751406099,
+                13.036877047051744
+            ]
+        }
+    },
+    {
+        "name": "Chennai_Place_2",
+        "rating": 4.4,
+        "wifi": 0.75,
+        "noise": 0.12,
+        "crowd": 0.44,
+        "location": {
+            "type": "Point",
+            "coordinates": [
+                80.25366533476782,
+                13.079090920838238
+            ]
+        }
+    },
+    {
+        "name": "Chennai_Place_3",
+        "rating": 4.0,
+        "wifi": 0.62,
+        "noise": 0.18,
+        "crowd": 0.57,
+        "location": {
+            "type": "Point",
+            "coordinates": [
+                80.27826060277835,
+                13.103851893848306
+            ]
+        }
+    },
+    {
+        "name": "Chennai_Place_4",
+        "rating": 3.6,
+        "wifi": 0.14,
+        "noise": 0.46,
+        "crowd": 0.38,
+        "location": {
+            "type": "Point",
+            "coordinates": [
+                80.23083391862305,
+                13.107962675204194
+            ]
+        }
+    },
+    {
+        "name": "Chennai_Place_5",
+        "rating": 4.0,
+        "wifi": 0.81,
+        "noise": 0.35,
+        "crowd": 0.56,
+        "location": {
+            "type": "Point",
+            "coordinates": [
+                80.29999543376263,
+                13.064022022863329
+            ]
+        }
+    },
+    {
+        "name": "Chennai_Place_6",
+        "rating": 4.8,
+        "wifi": 0.59,
+        "noise": 0.21,
+        "crowd": 0.7,
+        "location": {
+            "type": "Point",
+            "coordinates": [
+                80.23406113335972,
+                13.08128208136338
+            ]
+        }
+    },
+    {
+        "name": "Chennai_Place_7",
+        "rating": 4.4,
+        "wifi": 0.65,
+        "noise": 0.96,
+        "crowd": 0.4,
+        "location": {
+            "type": "Point",
+            "coordinates": [
+                80.24030467078978,
+                13.05423943306085
+            ]
+        }
+    },
+    {
+        "name": "Chennai_Place_8",
+        "rating": 4.6,
+        "wifi": 0.42,
+        "noise": 0.52,
+        "crowd": 0.55,
+        "location": {
+            "type": "Point",
+            "coordinates": [
+                80.25243877833684,
+                13.037073692847724
+            ]
+        }
+    },
+    {
+        "name": "Chennai_Place_9",
+        "rating": 3.2,
+        "wifi": 0.1,
+        "noise": 0.82,
+        "crowd": 0.17,
+        "location": {
+            "type": "Point",
+            "coordinates": [
+                80.30872370967926,
+                13.05312144734456
+            ]
+        }
+    },
+    {
+        "name": "Chennai_Place_10",
+        "rating": 4.4,
+        "wifi": 0.72,
+        "noise": 0.77,
+        "crowd": 0.69,
+        "location": {
+            "type": "Point",
+            "coordinates": [
+                80.25429377455728,
+                13.07910069766925
+            ]
+        }
+    },
+    {
+        "name": "Chennai_Place_11",
+        "rating": 3.3,
+        "wifi": 0.12,
+        "noise": 0.19,
+        "crowd": 0.1,
+        "location": {
+            "type": "Point",
+            "coordinates": [
+                80.24508779767491,
+                13.08054127687532
+            ]
+        }
+    },
+    {
+        "name": "Chennai_Place_12",
+        "rating": 3.8,
+        "wifi": 0.02,
+        "noise": 0.37,
+        "crowd": 0.27,
+        "location": {
+            "type": "Point",
+            "coordinates": [
+                80.29663762832405,
+                13.082253021581023
+            ]
+        }
+    },
+    {
+        "name": "Chennai_Place_13",
+        "rating": 4.7,
+        "wifi": 0.4,
+        "noise": 0.71,
+        "crowd": 0.47,
+        "location": {
+            "type": "Point",
+            "coordinates": [
+                80.31508215062553,
+                13.126636646616282
+            ]
+        }
+    },
+    {
+        "name": "Chennai_Place_14",
+        "rating": 4.7,
+        "wifi": 0.22,
+        "noise": 0.27,
+        "crowd": 0.45,
+        "location": {
+            "type": "Point",
+            "coordinates": [
+                80.27517245329265,
+                13.059484876715553
+            ]
+        }
+    },
+    {
+        "name": "Chennai_Place_15",
+        "rating": 4.4,
+        "wifi": 0.78,
+        "noise": 0.48,
+        "crowd": 0.39,
+        "location": {
+            "type": "Point",
+            "coordinates": [
+                80.3123202095117,
+                13.042377372065788
+            ]
+        }
+    },
+    {
+        "name": "Chennai_Place_16",
+        "rating": 4.2,
+        "wifi": 0.97,
+        "noise": 0.14,
+        "crowd": 0.54,
+        "location": {
+            "type": "Point",
+            "coordinates": [
+                80.2274884682866,
+                13.054548399180606
+            ]
+        }
+    },
+    {
+        "name": "Chennai_Place_17",
+        "rating": 3.5,
+        "wifi": 0.6,
+        "noise": 0.64,
+        "crowd": 0.86,
+        "location": {
+            "type": "Point",
+            "coordinates": [
+                80.27611503673663,
+                13.0411474995401
+            ]
+        }
+    },
+    {
+        "name": "Chennai_Place_18",
+        "rating": 3.5,
+        "wifi": 0.34,
+        "noise": 0.45,
+        "crowd": 0.5,
+        "location": {
+            "type": "Point",
+            "coordinates": [
+                80.31822905236557,
+                13.08089343456702
+            ]
+        }
+    },
+    {
+        "name": "Chennai_Place_19",
+        "rating": 3.3,
+        "wifi": 0.8,
+        "noise": 0.85,
+        "crowd": 0.0,
+        "location": {
+            "type": "Point",
+            "coordinates": [
+                80.22348830611497,
+                13.121192041735313
+            ]
+        }
+    },
+    {
+        "name": "Chennai_Place_20",
+        "rating": 5.0,
+        "wifi": 0.33,
+        "noise": 0.67,
+        "crowd": 0.18,
+        "location": {
+            "type": "Point",
+            "coordinates": [
+                80.25237748464713,
+                13.098496141840704
+            ]
+        }
+    },
+    {
+        "name": "Chennai_Place_21",
+        "rating": 3.5,
+        "wifi": 0.46,
+        "noise": 0.09,
+        "crowd": 0.02,
+        "location": {
+            "type": "Point",
+            "coordinates": [
+                80.31276730878193,
+                13.074117072429962
+            ]
+        }
+    },
+    {
+        "name": "Chennai_Place_22",
+        "rating": 3.7,
+        "wifi": 0.61,
+        "noise": 0.71,
+        "crowd": 0.24,
+        "location": {
+            "type": "Point",
+            "coordinates": [
+                80.24237597019838,
+                13.045353499277793
+            ]
+        }
+    },
+    {
+        "name": "Chennai_Place_23",
+        "rating": 4.3,
+        "wifi": 0.18,
+        "noise": 0.66,
+        "crowd": 0.42,
+        "location": {
+            "type": "Point",
+            "coordinates": [
+                80.26139568734605,
+                13.07173045536501
+            ]
+        }
+    },
+    {
+        "name": "Chennai_Place_24",
+        "rating": 3.8,
+        "wifi": 0.51,
+        "noise": 0.27,
+        "crowd": 0.17,
+        "location": {
+            "type": "Point",
+            "coordinates": [
+                80.28520096497442,
+                13.044873620848874
+            ]
+        }
+    },
+    {
+        "name": "Chennai_Place_25",
+        "rating": 3.5,
+        "wifi": 0.98,
+        "noise": 0.22,
+        "crowd": 0.38,
+        "location": {
+            "type": "Point",
+            "coordinates": [
+                80.29277380808044,
+                13.072569003924746
+            ]
+        }
+    },
+    {
+        "name": "Chennai_Place_26",
+        "rating": 4.4,
+        "wifi": 0.07,
+        "noise": 0.51,
+        "crowd": 0.83,
+        "location": {
+            "type": "Point",
+            "coordinates": [
+                80.2634388856531,
+                13.077914636901932
+            ]
+        }
+    },
+    {
+        "name": "Chennai_Place_27",
+        "rating": 3.0,
+        "wifi": 0.06,
+        "noise": 0.98,
+        "crowd": 0.96,
+        "location": {
+            "type": "Point",
+            "coordinates": [
+                80.30513381530393,
+                13.107293491202496
+            ]
+        }
+    },
+    {
+        "name": "Chennai_Place_28",
+        "rating": 3.6,
+        "wifi": 0.17,
+        "noise": 0.19,
+        "crowd": 0.9,
+        "location": {
+            "type": "Point",
+            "coordinates": [
+                80.31770103461783,
+                13.05537814091314
+            ]
+        }
+    },
+    {
+        "name": "Chennai_Place_29",
+        "rating": 4.4,
+        "wifi": 0.84,
+        "noise": 0.16,
+        "crowd": 0.03,
+        "location": {
+            "type": "Point",
+            "coordinates": [
+                80.25396109521999,
+                13.05304883015648
+            ]
+        }
+    },
+    {
+        "name": "Hyderabad_Place_0",
+        "rating": 3.4,
+        "wifi": 0.95,
+        "noise": 0.23,
+        "crowd": 0.86,
+        "location": {
+            "type": "Point",
+            "coordinates": [
+                78.49240793674421,
+                17.41224973532877
+            ]
+        }
+    },
+    {
+        "name": "Hyderabad_Place_1",
+        "rating": 4.3,
+        "wifi": 0.3,
+        "noise": 0.52,
+        "crowd": 0.87,
+        "location": {
+            "type": "Point",
+            "coordinates": [
+                78.46409524095351,
+                17.398596138386893
+            ]
+        }
+    },
+    {
+        "name": "Hyderabad_Place_2",
+        "rating": 3.4,
+        "wifi": 0.1,
+        "noise": 0.86,
+        "crowd": 0.03,
+        "location": {
+            "type": "Point",
+            "coordinates": [
+                78.44343718258594,
+                17.384864014200637
+            ]
+        }
+    },
+    {
+        "name": "Hyderabad_Place_3",
+        "rating": 3.4,
+        "wifi": 0.66,
+        "noise": 0.26,
+        "crowd": 0.23,
+        "location": {
+            "type": "Point",
+            "coordinates": [
+                78.4432239068077,
+                17.390183961028452
+            ]
+        }
+    },
+    {
+        "name": "Hyderabad_Place_4",
+        "rating": 4.7,
+        "wifi": 0.79,
+        "noise": 0.82,
+        "crowd": 0.35,
+        "location": {
+            "type": "Point",
+            "coordinates": [
+                78.46982777316333,
+                17.380665396188377
+            ]
+        }
+    },
+    {
+        "name": "Hyderabad_Place_5",
+        "rating": 3.2,
+        "wifi": 0.52,
+        "noise": 0.64,
+        "crowd": 0.99,
+        "location": {
+            "type": "Point",
+            "coordinates": [
+                78.51267548376119,
+                17.350747837751054
+            ]
+        }
+    },
+    {
+        "name": "Hyderabad_Place_6",
+        "rating": 3.6,
+        "wifi": 0.66,
+        "noise": 0.72,
+        "crowd": 0.43,
+        "location": {
+            "type": "Point",
+            "coordinates": [
+                78.47100048388135,
+                17.39427927558204
+            ]
+        }
+    },
+    {
+        "name": "Hyderabad_Place_7",
+        "rating": 4.1,
+        "wifi": 0.64,
+        "noise": 0.25,
+        "crowd": 0.79,
+        "location": {
+            "type": "Point",
+            "coordinates": [
+                78.52964483307709,
+                17.393690154147055
+            ]
+        }
+    },
+    {
+        "name": "Hyderabad_Place_8",
+        "rating": 3.7,
+        "wifi": 0.13,
+        "noise": 0.46,
+        "crowd": 0.76,
+        "location": {
+            "type": "Point",
+            "coordinates": [
+                78.45341523457024,
+                17.36912054240372
+            ]
+        }
+    },
+    {
+        "name": "Hyderabad_Place_9",
+        "rating": 4.4,
+        "wifi": 0.4,
+        "noise": 0.37,
+        "crowd": 0.46,
+        "location": {
+            "type": "Point",
+            "coordinates": [
+                78.52745732149837,
+                17.370598672122536
+            ]
+        }
+    },
+    {
+        "name": "Hyderabad_Place_10",
+        "rating": 4.8,
+        "wifi": 0.15,
+        "noise": 0.03,
+        "crowd": 0.18,
+        "location": {
+            "type": "Point",
+            "coordinates": [
+                78.4418610366165,
+                17.34026416302185
+            ]
+        }
+    },
+    {
+        "name": "Hyderabad_Place_11",
+        "rating": 4.8,
+        "wifi": 0.88,
+        "noise": 0.14,
+        "crowd": 0.99,
+        "location": {
+            "type": "Point",
+            "coordinates": [
+                78.52224257140745,
+                17.353642477831773
+            ]
+        }
+    },
+    {
+        "name": "Hyderabad_Place_12",
+        "rating": 4.6,
+        "wifi": 0.64,
+        "noise": 0.72,
+        "crowd": 0.79,
+        "location": {
+            "type": "Point",
+            "coordinates": [
+                78.50221072919865,
+                17.432847080601153
+            ]
+        }
+    },
+    {
+        "name": "Hyderabad_Place_13",
+        "rating": 3.9,
+        "wifi": 0.71,
+        "noise": 0.39,
+        "crowd": 0.49,
+        "location": {
+            "type": "Point",
+            "coordinates": [
+                78.50996094058192,
+                17.392947667490994
+            ]
+        }
+    },
+    {
+        "name": "Hyderabad_Place_14",
+        "rating": 3.3,
+        "wifi": 0.39,
+        "noise": 0.4,
+        "crowd": 0.39,
+        "location": {
+            "type": "Point",
+            "coordinates": [
+                78.44329076992732,
+                17.370534390261685
+            ]
+        }
+    },
+    {
+        "name": "Hyderabad_Place_15",
+        "rating": 4.7,
+        "wifi": 0.5,
+        "noise": 0.63,
+        "crowd": 0.19,
+        "location": {
+            "type": "Point",
+            "coordinates": [
+                78.53460251474891,
+                17.37007218725127
+            ]
+        }
+    },
+    {
+        "name": "Hyderabad_Place_16",
+        "rating": 4.1,
+        "wifi": 0.24,
+        "noise": 0.24,
+        "crowd": 0.09,
+        "location": {
+            "type": "Point",
+            "coordinates": [
+                78.46427015828756,
+                17.379654763775378
+            ]
+        }
+    },
+    {
+        "name": "Hyderabad_Place_17",
+        "rating": 4.9,
+        "wifi": 0.2,
+        "noise": 0.24,
+        "crowd": 0.94,
+        "location": {
+            "type": "Point",
+            "coordinates": [
+                78.50634335195072,
+                17.353719993494728
+            ]
+        }
+    },
+    {
+        "name": "Hyderabad_Place_18",
+        "rating": 5.0,
+        "wifi": 0.2,
+        "noise": 0.65,
+        "crowd": 0.09,
+        "location": {
+            "type": "Point",
+            "coordinates": [
+                78.48311346090414,
+                17.34762222042823
+            ]
+        }
+    },
+    {
+        "name": "Hyderabad_Place_19",
+        "rating": 3.7,
+        "wifi": 0.34,
+        "noise": 0.62,
+        "crowd": 0.01,
+        "location": {
+            "type": "Point",
+            "coordinates": [
+                78.4896376609866,
+                17.427490644760425
+            ]
+        }
+    },
+    {
+        "name": "Hyderabad_Place_20",
+        "rating": 4.4,
+        "wifi": 0.18,
+        "noise": 0.37,
+        "crowd": 0.1,
+        "location": {
+            "type": "Point",
+            "coordinates": [
+                78.45740640511941,
+                17.42490996978585
+            ]
+        }
+    },
+    {
+        "name": "Hyderabad_Place_21",
+        "rating": 4.0,
+        "wifi": 0.53,
+        "noise": 0.42,
+        "crowd": 0.26,
+        "location": {
+            "type": "Point",
+            "coordinates": [
+                78.46787958618398,
+                17.35613795844242
+            ]
+        }
+    },
+    {
+        "name": "Hyderabad_Place_22",
+        "rating": 4.9,
+        "wifi": 0.46,
+        "noise": 0.5,
+        "crowd": 0.97,
+        "location": {
+            "type": "Point",
+            "coordinates": [
+                78.49698183034901,
+                17.42045867370853
+            ]
+        }
+    },
+    {
+        "name": "Hyderabad_Place_23",
+        "rating": 4.1,
+        "wifi": 0.18,
+        "noise": 0.3,
+        "crowd": 0.57,
+        "location": {
+            "type": "Point",
+            "coordinates": [
+                78.44807342669607,
+                17.431712519647892
+            ]
+        }
+    },
+    {
+        "name": "Hyderabad_Place_24",
+        "rating": 4.1,
+        "wifi": 0.74,
+        "noise": 0.98,
+        "crowd": 0.74,
+        "location": {
+            "type": "Point",
+            "coordinates": [
+                78.52655472428646,
+                17.345553413435336
+            ]
+        }
+    },
+    {
+        "name": "Hyderabad_Place_25",
+        "rating": 3.6,
+        "wifi": 0.66,
+        "noise": 0.66,
+        "crowd": 0.35,
+        "location": {
+            "type": "Point",
+            "coordinates": [
+                78.5336503486338,
+                17.408258449274953
+            ]
+        }
+    },
+    {
+        "name": "Hyderabad_Place_26",
+        "rating": 3.5,
+        "wifi": 0.67,
+        "noise": 0.0,
+        "crowd": 0.97,
+        "location": {
+            "type": "Point",
+            "coordinates": [
+                78.4471860301935,
+                17.38300452570144
+            ]
+        }
+    },
+    {
+        "name": "Hyderabad_Place_27",
+        "rating": 3.9,
+        "wifi": 0.94,
+        "noise": 0.71,
+        "crowd": 0.23,
+        "location": {
+            "type": "Point",
+            "coordinates": [
+                78.53168591645412,
+                17.391206186854447
+            ]
+        }
+    },
+    {
+        "name": "Hyderabad_Place_28",
+        "rating": 4.8,
+        "wifi": 0.37,
+        "noise": 0.99,
+        "crowd": 0.13,
+        "location": {
+            "type": "Point",
+            "coordinates": [
+                78.4817954141232,
+                17.425002894049253
+            ]
+        }
+    },
+    {
+        "name": "Hyderabad_Place_29",
+        "rating": 3.5,
+        "wifi": 0.27,
+        "noise": 0.84,
+        "crowd": 0.2,
+        "location": {
+            "type": "Point",
+            "coordinates": [
+                78.46101579012148,
+                17.413492476221155
+            ]
+        }
+    },
+    {
+        "name": "New York_Place_0",
+        "rating": 3.4,
+        "wifi": 0.05,
+        "noise": 0.66,
+        "crowd": 0.99,
+        "location": {
+            "type": "Point",
+            "coordinates": [
+                -73.96941410309898,
+                40.75114007917562
+            ]
+        }
+    },
+    {
+        "name": "New York_Place_1",
+        "rating": 3.3,
+        "wifi": 0.06,
+        "noise": 0.26,
+        "crowd": 0.88,
+        "location": {
+            "type": "Point",
+            "coordinates": [
+                -74.04712607718605,
+                40.68147215674859
+            ]
+        }
+    },
+    {
+        "name": "New York_Place_2",
+        "rating": 3.4,
+        "wifi": 0.53,
+        "noise": 0.29,
+        "crowd": 0.08,
+        "location": {
+            "type": "Point",
+            "coordinates": [
+                -74.05383661018021,
+                40.687965534505196
+            ]
+        }
+    },
+    {
+        "name": "New York_Place_3",
+        "rating": 3.5,
+        "wifi": 0.79,
+        "noise": 0.22,
+        "crowd": 0.87,
+        "location": {
+            "type": "Point",
+            "coordinates": [
+                -73.9605078139966,
+                40.66689305213007
+            ]
+        }
+    },
+    {
+        "name": "New York_Place_4",
+        "rating": 4.7,
+        "wifi": 0.73,
+        "noise": 0.86,
+        "crowd": 0.72,
+        "location": {
+            "type": "Point",
+            "coordinates": [
+                -74.04162506229623,
+                40.723383800223836
+            ]
+        }
+    },
+    {
+        "name": "New York_Place_5",
+        "rating": 4.0,
+        "wifi": 0.91,
+        "noise": 0.36,
+        "crowd": 0.1,
+        "location": {
+            "type": "Point",
+            "coordinates": [
+                -74.01653461368305,
+                40.67839553389829
+            ]
+        }
+    },
+    {
+        "name": "New York_Place_6",
+        "rating": 3.3,
+        "wifi": 0.92,
+        "noise": 0.52,
+        "crowd": 0.27,
+        "location": {
+            "type": "Point",
+            "coordinates": [
+                -73.98539226536023,
+                40.6908047415472
+            ]
+        }
+    },
+    {
+        "name": "New York_Place_7",
+        "rating": 3.3,
+        "wifi": 0.88,
+        "noise": 0.91,
+        "crowd": 0.65,
+        "location": {
+            "type": "Point",
+            "coordinates": [
+                -74.04236292745588,
+                40.70065354466163
+            ]
+        }
+    },
+    {
+        "name": "New York_Place_8",
+        "rating": 3.1,
+        "wifi": 0.28,
+        "noise": 0.84,
+        "crowd": 0.77,
+        "location": {
+            "type": "Point",
+            "coordinates": [
+                -73.9634241826006,
+                40.74918872898796
+            ]
+        }
+    },
+    {
+        "name": "New York_Place_9",
+        "rating": 4.2,
+        "wifi": 0.19,
+        "noise": 0.33,
+        "crowd": 0.9,
+        "location": {
+            "type": "Point",
+            "coordinates": [
+                -74.05358429006041,
+                40.66610399246266
+            ]
+        }
+    },
+    {
+        "name": "New York_Place_10",
+        "rating": 3.8,
+        "wifi": 0.12,
+        "noise": 0.91,
+        "crowd": 0.58,
+        "location": {
+            "type": "Point",
+            "coordinates": [
+                -74.05204846287032,
+                40.72369254226203
+            ]
+        }
+    },
+    {
+        "name": "New York_Place_11",
+        "rating": 3.5,
+        "wifi": 0.87,
+        "noise": 0.91,
+        "crowd": 0.98,
+        "location": {
+            "type": "Point",
+            "coordinates": [
+                -74.04668798410454,
+                40.73512914265239
+            ]
+        }
+    },
+    {
+        "name": "New York_Place_12",
+        "rating": 3.1,
+        "wifi": 0.84,
+        "noise": 0.73,
+        "crowd": 0.89,
+        "location": {
+            "type": "Point",
+            "coordinates": [
+                -73.97113843699782,
+                40.714724431735114
+            ]
+        }
+    },
+    {
+        "name": "New York_Place_13",
+        "rating": 3.7,
+        "wifi": 0.31,
+        "noise": 0.01,
+        "crowd": 0.15,
+        "location": {
+            "type": "Point",
+            "coordinates": [
+                -73.98097876615662,
+                40.69084168677816
+            ]
+        }
+    },
+    {
+        "name": "New York_Place_14",
+        "rating": 3.2,
+        "wifi": 0.87,
+        "noise": 0.97,
+        "crowd": 0.43,
+        "location": {
+            "type": "Point",
+            "coordinates": [
+                -73.95836244256196,
+                40.70160526906953
+            ]
+        }
+    },
+    {
+        "name": "New York_Place_15",
+        "rating": 3.9,
+        "wifi": 0.89,
+        "noise": 0.24,
+        "crowd": 0.77,
+        "location": {
+            "type": "Point",
+            "coordinates": [
+                -73.97201172076156,
+                40.75084009971793
+            ]
+        }
+    },
+    {
+        "name": "New York_Place_16",
+        "rating": 3.5,
+        "wifi": 0.46,
+        "noise": 0.66,
+        "crowd": 0.15,
+        "location": {
+            "type": "Point",
+            "coordinates": [
+                -74.00058849631559,
+                40.732244629803894
+            ]
+        }
+    },
+    {
+        "name": "New York_Place_17",
+        "rating": 4.2,
+        "wifi": 0.16,
+        "noise": 0.6,
+        "crowd": 0.36,
+        "location": {
+            "type": "Point",
+            "coordinates": [
+                -73.98546396529362,
+                40.67596556780332
+            ]
+        }
+    },
+    {
+        "name": "New York_Place_18",
+        "rating": 3.9,
+        "wifi": 0.53,
+        "noise": 0.57,
+        "crowd": 0.11,
+        "location": {
+            "type": "Point",
+            "coordinates": [
+                -74.03513788811249,
+                40.705559534320905
+            ]
+        }
+    },
+    {
+        "name": "New York_Place_19",
+        "rating": 4.4,
+        "wifi": 0.96,
+        "noise": 0.46,
+        "crowd": 0.69,
+        "location": {
+            "type": "Point",
+            "coordinates": [
+                -74.0047208540525,
+                40.726384812138726
+            ]
+        }
+    },
+    {
+        "name": "New York_Place_20",
+        "rating": 3.4,
+        "wifi": 0.31,
+        "noise": 0.74,
+        "crowd": 0.1,
+        "location": {
+            "type": "Point",
+            "coordinates": [
+                -74.00142317484486,
+                40.718041954751996
+            ]
+        }
+    },
+    {
+        "name": "New York_Place_21",
+        "rating": 3.9,
+        "wifi": 0.58,
+        "noise": 0.78,
+        "crowd": 0.06,
+        "location": {
+            "type": "Point",
+            "coordinates": [
+                -73.95731882900785,
+                40.745091133040056
+            ]
+        }
+    },
+    {
+        "name": "New York_Place_22",
+        "rating": 3.9,
+        "wifi": 0.38,
+        "noise": 0.72,
+        "crowd": 0.95,
+        "location": {
+            "type": "Point",
+            "coordinates": [
+                -73.9947417909065,
+                40.74042899455932
+            ]
+        }
+    },
+    {
+        "name": "New York_Place_23",
+        "rating": 3.6,
+        "wifi": 0.06,
+        "noise": 0.42,
+        "crowd": 0.68,
+        "location": {
+            "type": "Point",
+            "coordinates": [
+                -74.02552114199197,
+                40.66598731671187
+            ]
+        }
+    },
+    {
+        "name": "New York_Place_24",
+        "rating": 3.8,
+        "wifi": 0.26,
+        "noise": 0.57,
+        "crowd": 0.97,
+        "location": {
+            "type": "Point",
+            "coordinates": [
+                -73.99620641920306,
+                40.679963693883565
+            ]
+        }
+    },
+    {
+        "name": "New York_Place_25",
+        "rating": 3.0,
+        "wifi": 0.06,
+        "noise": 0.92,
+        "crowd": 0.75,
+        "location": {
+            "type": "Point",
+            "coordinates": [
+                -74.04378443981885,
+                40.759643883374395
+            ]
+        }
+    },
+    {
+        "name": "New York_Place_26",
+        "rating": 3.0,
+        "wifi": 0.39,
+        "noise": 0.94,
+        "crowd": 0.33,
+        "location": {
+            "type": "Point",
+            "coordinates": [
+                -74.01475400820544,
+                40.750963513117995
+            ]
+        }
+    },
+    {
+        "name": "New York_Place_27",
+        "rating": 3.6,
+        "wifi": 0.92,
+        "noise": 0.73,
+        "crowd": 0.27,
+        "location": {
+            "type": "Point",
+            "coordinates": [
+                -73.97170910061695,
+                40.75084490794414
+            ]
+        }
+    },
+    {
+        "name": "New York_Place_28",
+        "rating": 3.4,
+        "wifi": 0.64,
+        "noise": 0.22,
+        "crowd": 0.93,
+        "location": {
+            "type": "Point",
+            "coordinates": [
+                -73.98214532197191,
+                40.6816058763652
+            ]
+        }
+    },
+    {
+        "name": "New York_Place_29",
+        "rating": 3.8,
+        "wifi": 0.9,
+        "noise": 0.37,
+        "crowd": 0.97,
+        "location": {
+            "type": "Point",
+            "coordinates": [
+                -74.05358417586916,
+                40.665626851760614
+            ]
+        }
+    },
+    {
+        "name": "London_Place_0",
+        "rating": 4.1,
+        "wifi": 0.3,
+        "noise": 0.38,
+        "crowd": 0.24,
+        "location": {
+            "type": "Point",
+            "coordinates": [
+                -0.1580558100758354,
+                51.544403810888184
+            ]
+        }
+    },
+    {
+        "name": "London_Place_1",
+        "rating": 3.7,
+        "wifi": 0.33,
+        "noise": 0.49,
+        "crowd": 0.17,
+        "location": {
+            "type": "Point",
+            "coordinates": [
+                -0.16585087689959202,
+                51.5012225578629
+            ]
+        }
+    },
+    {
+        "name": "London_Place_2",
+        "rating": 4.9,
+        "wifi": 0.83,
+        "noise": 0.51,
+        "crowd": 0.16,
+        "location": {
+            "type": "Point",
+            "coordinates": [
+                -0.1719305981617471,
+                51.48428839700577
+            ]
+        }
+    },
+    {
+        "name": "London_Place_3",
+        "rating": 3.5,
+        "wifi": 0.68,
+        "noise": 0.19,
+        "crowd": 0.43,
+        "location": {
+            "type": "Point",
+            "coordinates": [
+                -0.09311666235496689,
+                51.49101410075751
+            ]
+        }
+    },
+    {
+        "name": "London_Place_4",
+        "rating": 3.0,
+        "wifi": 0.96,
+        "noise": 0.72,
+        "crowd": 0.01,
+        "location": {
+            "type": "Point",
+            "coordinates": [
+                -0.13006734766415579,
+                51.47970041369651
+            ]
+        }
+    },
+    {
+        "name": "London_Place_5",
+        "rating": 3.8,
+        "wifi": 0.96,
+        "noise": 0.27,
+        "crowd": 0.59,
+        "location": {
+            "type": "Point",
+            "coordinates": [
+                -0.10888403106220225,
+                51.51511423342276
+            ]
+        }
+    },
+    {
+        "name": "London_Place_6",
+        "rating": 4.5,
+        "wifi": 0.92,
+        "noise": 0.74,
+        "crowd": 1.0,
+        "location": {
+            "type": "Point",
+            "coordinates": [
+                -0.14521038980504603,
+                51.48197245455464
+            ]
+        }
+    },
+    {
+        "name": "London_Place_7",
+        "rating": 3.1,
+        "wifi": 0.71,
+        "noise": 0.0,
+        "crowd": 0.72,
+        "location": {
+            "type": "Point",
+            "coordinates": [
+                -0.12643669012194464,
+                51.52392578135285
+            ]
+        }
+    },
+    {
+        "name": "London_Place_8",
+        "rating": 3.5,
+        "wifi": 0.89,
+        "noise": 0.33,
+        "crowd": 0.56,
+        "location": {
+            "type": "Point",
+            "coordinates": [
+                -0.16190922118883844,
+                51.490359224335975
+            ]
+        }
+    },
+    {
+        "name": "London_Place_9",
+        "rating": 3.4,
+        "wifi": 0.02,
+        "noise": 0.43,
+        "crowd": 0.93,
+        "location": {
+            "type": "Point",
+            "coordinates": [
+                -0.07807173104015998,
+                51.500270668276784
+            ]
+        }
+    },
+    {
+        "name": "London_Place_10",
+        "rating": 3.8,
+        "wifi": 0.63,
+        "noise": 0.92,
+        "crowd": 0.33,
+        "location": {
+            "type": "Point",
+            "coordinates": [
+                -0.13095094760558923,
+                51.493347697398974
+            ]
+        }
+    },
+    {
+        "name": "London_Place_11",
+        "rating": 4.4,
+        "wifi": 0.13,
+        "noise": 0.85,
+        "crowd": 0.44,
+        "location": {
+            "type": "Point",
+            "coordinates": [
+                -0.12570265802042413,
+                51.46680408607868
+            ]
+        }
+    },
+    {
+        "name": "London_Place_12",
+        "rating": 5.0,
+        "wifi": 0.94,
+        "noise": 0.9,
+        "crowd": 0.57,
+        "location": {
+            "type": "Point",
+            "coordinates": [
+                -0.1476447982388538,
+                51.48305502954193
+            ]
+        }
+    },
+    {
+        "name": "London_Place_13",
+        "rating": 4.5,
+        "wifi": 0.39,
+        "noise": 0.59,
+        "crowd": 0.84,
+        "location": {
+            "type": "Point",
+            "coordinates": [
+                -0.12718321705084173,
+                51.49153475030621
+            ]
+        }
+    },
+    {
+        "name": "London_Place_14",
+        "rating": 5.0,
+        "wifi": 0.71,
+        "noise": 0.05,
+        "crowd": 0.24,
+        "location": {
+            "type": "Point",
+            "coordinates": [
+                -0.09361585580329172,
+                51.5379806680946
+            ]
+        }
+    },
+    {
+        "name": "London_Place_15",
+        "rating": 4.1,
+        "wifi": 0.89,
+        "noise": 0.72,
+        "crowd": 0.9,
+        "location": {
+            "type": "Point",
+            "coordinates": [
+                -0.1651024334838051,
+                51.52553172210822
+            ]
+        }
+    },
+    {
+        "name": "London_Place_16",
+        "rating": 4.4,
+        "wifi": 0.11,
+        "noise": 0.73,
+        "crowd": 0.94,
+        "location": {
+            "type": "Point",
+            "coordinates": [
+                -0.10492422816730491,
+                51.478163424995564
+            ]
+        }
+    },
+    {
+        "name": "London_Place_17",
+        "rating": 3.6,
+        "wifi": 0.33,
+        "noise": 0.03,
+        "crowd": 0.62,
+        "location": {
+            "type": "Point",
+            "coordinates": [
+                -0.17561243580015332,
+                51.529420602231454
+            ]
+        }
+    },
+    {
+        "name": "London_Place_18",
+        "rating": 4.7,
+        "wifi": 0.51,
+        "noise": 0.82,
+        "crowd": 0.78,
+        "location": {
+            "type": "Point",
+            "coordinates": [
+                -0.0826169752629671,
+                51.48116896146027
+            ]
+        }
+    },
+    {
+        "name": "London_Place_19",
+        "rating": 3.7,
+        "wifi": 0.2,
+        "noise": 0.66,
+        "crowd": 0.59,
+        "location": {
+            "type": "Point",
+            "coordinates": [
+                -0.08739682555018327,
+                51.502213857200736
+            ]
+        }
+    },
+    {
+        "name": "London_Place_20",
+        "rating": 3.5,
+        "wifi": 0.58,
+        "noise": 0.6,
+        "crowd": 0.51,
+        "location": {
+            "type": "Point",
+            "coordinates": [
+                -0.08847408705622693,
+                51.48429192182725
+            ]
+        }
+    },
+    {
+        "name": "London_Place_21",
+        "rating": 4.1,
+        "wifi": 1.0,
+        "noise": 0.74,
+        "crowd": 0.53,
+        "location": {
+            "type": "Point",
+            "coordinates": [
+                -0.1050799300421823,
+                51.45915596752589
+            ]
+        }
+    },
+    {
+        "name": "London_Place_22",
+        "rating": 3.3,
+        "wifi": 0.78,
+        "noise": 0.94,
+        "crowd": 0.21,
+        "location": {
+            "type": "Point",
+            "coordinates": [
+                -0.13912586218104872,
+                51.46158299057231
+            ]
+        }
+    },
+    {
+        "name": "London_Place_23",
+        "rating": 4.4,
+        "wifi": 0.65,
+        "noise": 0.98,
+        "crowd": 0.26,
+        "location": {
+            "type": "Point",
+            "coordinates": [
+                -0.164808032933574,
+                51.55433964004027
+            ]
+        }
+    },
+    {
+        "name": "London_Place_24",
+        "rating": 3.6,
+        "wifi": 0.26,
+        "noise": 0.75,
+        "crowd": 0.4,
+        "location": {
+            "type": "Point",
+            "coordinates": [
+                -0.15225959981996184,
+                51.469404556777334
+            ]
+        }
+    },
+    {
+        "name": "London_Place_25",
+        "rating": 4.5,
+        "wifi": 0.2,
+        "noise": 0.86,
+        "crowd": 0.75,
+        "location": {
+            "type": "Point",
+            "coordinates": [
+                -0.11267919144987781,
+                51.463586869967905
+            ]
+        }
+    },
+    {
+        "name": "London_Place_26",
+        "rating": 3.3,
+        "wifi": 0.2,
+        "noise": 0.47,
+        "crowd": 0.07,
+        "location": {
+            "type": "Point",
+            "coordinates": [
+                -0.12457665888376318,
+                51.49598471458264
+            ]
+        }
+    },
+    {
+        "name": "London_Place_27",
+        "rating": 3.6,
+        "wifi": 0.38,
+        "noise": 0.49,
+        "crowd": 0.39,
+        "location": {
+            "type": "Point",
+            "coordinates": [
+                -0.10085476402144701,
+                51.54621089737894
+            ]
+        }
+    },
+    {
+        "name": "London_Place_28",
+        "rating": 3.3,
+        "wifi": 0.97,
+        "noise": 0.87,
+        "crowd": 0.94,
+        "location": {
+            "type": "Point",
+            "coordinates": [
+                -0.12693414887391877,
+                51.546903794163185
+            ]
+        }
+    },
+    {
+        "name": "London_Place_29",
+        "rating": 3.1,
+        "wifi": 0.55,
+        "noise": 0.17,
+        "crowd": 0.55,
+        "location": {
+            "type": "Point",
+            "coordinates": [
+                -0.07893889470401226,
+                51.457691609537804
+            ]
+        }
+    },
+    {
+        "name": "Paris_Place_0",
+        "rating": 4.1,
+        "wifi": 0.44,
+        "noise": 0.95,
+        "crowd": 0.6,
+        "location": {
+            "type": "Point",
+            "coordinates": [
+                2.375800120285408,
+                48.82203115820177
+            ]
+        }
+    },
+    {
+        "name": "Paris_Place_1",
+        "rating": 4.1,
+        "wifi": 0.57,
+        "noise": 0.67,
+        "crowd": 0.37,
+        "location": {
+            "type": "Point",
+            "coordinates": [
+                2.3879372955238614,
+                48.90164515726792
+            ]
+        }
+    },
+    {
+        "name": "Paris_Place_2",
+        "rating": 4.4,
+        "wifi": 0.7,
+        "noise": 0.59,
+        "crowd": 0.62,
+        "location": {
+            "type": "Point",
+            "coordinates": [
+                2.3450670603869463,
+                48.90440611012869
+            ]
+        }
+    },
+    {
+        "name": "Paris_Place_3",
+        "rating": 4.2,
+        "wifi": 0.39,
+        "noise": 0.5,
+        "crowd": 0.8,
+        "location": {
+            "type": "Point",
+            "coordinates": [
+                2.31167595699134,
+                48.846979891460684
+            ]
+        }
+    },
+    {
+        "name": "Paris_Place_4",
+        "rating": 3.8,
+        "wifi": 0.31,
+        "noise": 0.32,
+        "crowd": 0.42,
+        "location": {
+            "type": "Point",
+            "coordinates": [
+                2.344747177467752,
+                48.882155900724015
+            ]
+        }
+    },
+    {
+        "name": "Paris_Place_5",
+        "rating": 3.7,
+        "wifi": 0.72,
+        "noise": 0.37,
+        "crowd": 0.57,
+        "location": {
+            "type": "Point",
+            "coordinates": [
+                2.306857832728083,
+                48.84112543989886
+            ]
+        }
+    },
+    {
+        "name": "Paris_Place_6",
+        "rating": 3.3,
+        "wifi": 0.17,
+        "noise": 0.69,
+        "crowd": 0.6,
+        "location": {
+            "type": "Point",
+            "coordinates": [
+                2.3362592062234837,
+                48.81566783221358
+            ]
+        }
+    },
+    {
+        "name": "Paris_Place_7",
+        "rating": 4.1,
+        "wifi": 0.07,
+        "noise": 0.25,
+        "crowd": 0.8,
+        "location": {
+            "type": "Point",
+            "coordinates": [
+                2.387097179285697,
+                48.83678149525223
+            ]
+        }
+    },
+    {
+        "name": "Paris_Place_8",
+        "rating": 3.2,
+        "wifi": 0.44,
+        "noise": 0.02,
+        "crowd": 0.08,
+        "location": {
+            "type": "Point",
+            "coordinates": [
+                2.3574635791553953,
+                48.90330861156248
+            ]
+        }
+    },
+    {
+        "name": "Paris_Place_9",
+        "rating": 3.6,
+        "wifi": 0.32,
+        "noise": 0.34,
+        "crowd": 0.78,
+        "location": {
+            "type": "Point",
+            "coordinates": [
+                2.3387350992732605,
+                48.820941245466734
+            ]
+        }
+    },
+    {
+        "name": "Paris_Place_10",
+        "rating": 4.2,
+        "wifi": 0.94,
+        "noise": 0.75,
+        "crowd": 0.15,
+        "location": {
+            "type": "Point",
+            "coordinates": [
+                2.3729213479105598,
+                48.830372562408655
+            ]
+        }
+    },
+    {
+        "name": "Paris_Place_11",
+        "rating": 4.6,
+        "wifi": 0.96,
+        "noise": 0.09,
+        "crowd": 0.83,
+        "location": {
+            "type": "Point",
+            "coordinates": [
+                2.3369345224238356,
+                48.85397832483834
+            ]
+        }
+    },
+    {
+        "name": "Paris_Place_12",
+        "rating": 3.5,
+        "wifi": 0.28,
+        "noise": 0.93,
+        "crowd": 0.91,
+        "location": {
+            "type": "Point",
+            "coordinates": [
+                2.3451374990957556,
+                48.88809073259935
+            ]
+        }
+    },
+    {
+        "name": "Paris_Place_13",
+        "rating": 4.1,
+        "wifi": 0.12,
+        "noise": 0.77,
+        "crowd": 0.81,
+        "location": {
+            "type": "Point",
+            "coordinates": [
+                2.3955011120258245,
+                48.8076392956439
+            ]
+        }
+    },
+    {
+        "name": "Paris_Place_14",
+        "rating": 4.6,
+        "wifi": 0.36,
+        "noise": 0.14,
+        "crowd": 0.44,
+        "location": {
+            "type": "Point",
+            "coordinates": [
+                2.3566087790422774,
+                48.85356890145297
+            ]
+        }
+    },
+    {
+        "name": "Paris_Place_15",
+        "rating": 3.1,
+        "wifi": 0.89,
+        "noise": 0.32,
+        "crowd": 0.72,
+        "location": {
+            "type": "Point",
+            "coordinates": [
+                2.3036324073481906,
+                48.87840180783536
+            ]
+        }
+    },
+    {
+        "name": "Paris_Place_16",
+        "rating": 4.8,
+        "wifi": 0.43,
+        "noise": 0.93,
+        "crowd": 0.18,
+        "location": {
+            "type": "Point",
+            "coordinates": [
+                2.321122702016578,
+                48.87242805524922
+            ]
+        }
+    },
+    {
+        "name": "Paris_Place_17",
+        "rating": 3.1,
+        "wifi": 0.37,
+        "noise": 0.81,
+        "crowd": 0.2,
+        "location": {
+            "type": "Point",
+            "coordinates": [
+                2.368934463528703,
+                48.83378579917542
+            ]
+        }
+    },
+    {
+        "name": "Paris_Place_18",
+        "rating": 4.9,
+        "wifi": 0.15,
+        "noise": 0.25,
+        "crowd": 0.48,
+        "location": {
+            "type": "Point",
+            "coordinates": [
+                2.346599888687419,
+                48.881389317332506
+            ]
+        }
+    },
+    {
+        "name": "Paris_Place_19",
+        "rating": 4.7,
+        "wifi": 0.42,
+        "noise": 0.18,
+        "crowd": 0.48,
+        "location": {
+            "type": "Point",
+            "coordinates": [
+                2.3065508893425406,
+                48.84288905257663
+            ]
+        }
+    },
+    {
+        "name": "Paris_Place_20",
+        "rating": 4.1,
+        "wifi": 0.06,
+        "noise": 0.83,
+        "crowd": 0.71,
+        "location": {
+            "type": "Point",
+            "coordinates": [
+                2.326699584847449,
+                48.845329152192804
+            ]
+        }
+    },
+    {
+        "name": "Paris_Place_21",
+        "rating": 4.0,
+        "wifi": 0.08,
+        "noise": 0.57,
+        "crowd": 0.89,
+        "location": {
+            "type": "Point",
+            "coordinates": [
+                2.3605666795776457,
+                48.831190817593914
+            ]
+        }
+    },
+    {
+        "name": "Paris_Place_22",
+        "rating": 3.3,
+        "wifi": 0.64,
+        "noise": 0.34,
+        "crowd": 0.63,
+        "location": {
+            "type": "Point",
+            "coordinates": [
+                2.306207264906216,
+                48.80897477347556
+            ]
+        }
+    },
+    {
+        "name": "Paris_Place_23",
+        "rating": 3.1,
+        "wifi": 0.14,
+        "noise": 0.37,
+        "crowd": 0.01,
+        "location": {
+            "type": "Point",
+            "coordinates": [
+                2.3073423568294555,
+                48.86828816204352
+            ]
+        }
+    },
+    {
+        "name": "Paris_Place_24",
+        "rating": 3.2,
+        "wifi": 0.51,
+        "noise": 0.67,
+        "crowd": 0.52,
+        "location": {
+            "type": "Point",
+            "coordinates": [
+                2.3126776740303976,
+                48.87693961902312
+            ]
+        }
+    },
+    {
+        "name": "Paris_Place_25",
+        "rating": 4.6,
+        "wifi": 0.36,
+        "noise": 0.79,
+        "crowd": 0.49,
+        "location": {
+            "type": "Point",
+            "coordinates": [
+                2.347613989110535,
+                48.90506157556104
+            ]
+        }
+    },
+    {
+        "name": "Paris_Place_26",
+        "rating": 3.9,
+        "wifi": 0.35,
+        "noise": 0.27,
+        "crowd": 0.53,
+        "location": {
+            "type": "Point",
+            "coordinates": [
+                2.40138233444556,
+                48.81633364689839
+            ]
+        }
+    },
+    {
+        "name": "Paris_Place_27",
+        "rating": 4.0,
+        "wifi": 0.76,
+        "noise": 0.52,
+        "crowd": 0.77,
+        "location": {
+            "type": "Point",
+            "coordinates": [
+                2.3179343563826427,
+                48.823019045831856
+            ]
+        }
+    },
+    {
+        "name": "Paris_Place_28",
+        "rating": 4.5,
+        "wifi": 0.35,
+        "noise": 0.52,
+        "crowd": 0.45,
+        "location": {
+            "type": "Point",
+            "coordinates": [
+                2.3754329744914866,
+                48.818210826628544
+            ]
+        }
+    },
+    {
+        "name": "Paris_Place_29",
+        "rating": 4.6,
+        "wifi": 0.06,
+        "noise": 0.64,
+        "crowd": 0.14,
+        "location": {
+            "type": "Point",
+            "coordinates": [
+                2.3612607324197414,
+                48.89680199143512
+            ]
+        }
+    }
+]
